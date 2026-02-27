@@ -1,7 +1,8 @@
 from django.urls import path
-from . import views
+from .views import create_message
+
 
 urlpatterns = [
-    path('add', views.add),
-    path('show', views.show),
+    path('create-message/', create_message),                
+    path('create-message/<int:message_id>/', create_message),  
 ]
